@@ -1,0 +1,5 @@
+# Ignorar la carpeta del entorno virtual
+.Testeo/
+# Otros archivos comunes a ignorar
+*.pyc
+__pycache__/
